@@ -1,19 +1,18 @@
 diff --git a/bdk-ffi/Cargo.toml b/bdk-ffi/Cargo.toml
-index 473d994..650f6cf 100644
 --- a/bdk-ffi/Cargo.toml
 +++ b/bdk-ffi/Cargo.toml
 @@ -1,5 +1,5 @@
  [package]
 -name = "bdk-ffi"
 +name = "bdkffi"
- version = "3.1.1"
+ version = "3.2.0"
  homepage = "https://bitcoindevkit.org"
  repository = "https://github.com/bitcoindevkit/bdk"
-@@ -21,6 +21,7 @@ bdk_electrum = { version = "0.24.0", default-features = false, features = ["use-
- bdk_kyoto = { version = "0.17.1" }
- 
- uniffi = { version = "=0.31.2", features = ["cli"]}
+@@ -25,6 +25,7 @@ bdk_electrum = { version = "0.24.1", default-features = false, features = ["use-
+ bdk_kyoto = { version = "0.19.0" }
+
+ uniffi = { version = "=0.31.2"}
 +tokio = { version = "1", features = ["rt-multi-thread"] }
  thiserror = "2.0.17"
- 
+
  [build-dependencies]
