@@ -33,6 +33,10 @@ until [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1"
 done
 
 echo "==> Building and installing the release APK"
+# Gradle doesn't notice when only node_modules/bdk-rn changes (a new tarball), so it
+# keeps the old JS bundle and the app fails uniffi's checksum check against the new
+# native library. Delete the bundle so it is always rebuilt.
+rm -rf android/app/build/generated/assets/react android/app/build/intermediates/assets
 # installRelease covers assemble + install, and skips the Metro dev server.
 (cd android && ./gradlew :app:installRelease --console=plain)
 
