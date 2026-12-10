@@ -35,6 +35,7 @@ nav = [
   { "Getting Started" = [
     { "Overview" = "overview.md" },
     { "Build" = "build.md" },
+    { "Test" = "test.md" },
     { "Notes" = "notes.md" },
   ]},
   { "Example Apps" = [
